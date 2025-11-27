@@ -1,0 +1,33 @@
+# Reddit API Configuration Template
+#
+# Instructions:
+# 1. Copy this file to 'config.ini'
+# 2. Fill in your Reddit API credentials
+# 3. Never commit config.ini to version control (it's in .gitignore)
+#
+# To get Reddit API credentials:
+# 1. Go to https://www.reddit.com/prefs/apps
+# 2. Click "Create App" or "Create Another App"
+# 3. Select "script" as the app type
+# 4. Fill in the required fields:
+#    - name: Your app name (e.g., "MyRedditScraper")
+#    - redirect uri: http://localhost:8080 (not used for scripts but required)
+# 5. Click "Create app"
+# 6. Copy the client_id (under the app name) and client_secret
+
+[reddit]
+# Your Reddit app client ID (found under your app name)
+client_id = YOUR_CLIENT_ID_HERE
+
+# Your Reddit app client secret
+client_secret = YOUR_CLIENT_SECRET_HERE
+
+# A unique user agent for your application
+# Format: <platform>:<app ID>:<version> (by /u/<reddit username>)
+# Example: linux:myredditscaper:v1.0.0 (by /u/myusername)
+user_agent = YOUR_USER_AGENT_HERE
+
+# Optional: Reddit account credentials (only needed for certain API calls)
+# For read-only scraping, these are typically not required
+# username = YOUR_REDDIT_USERNAME
+# password = YOUR_REDDIT_PASSWORD

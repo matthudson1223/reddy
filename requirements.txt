@@ -1,0 +1,12 @@
+# Reddit API Wrapper
+praw>=7.7.1
+
+# Progress bars for better UX
+tqdm>=4.66.1
+
+# Required by PRAW for API requests
+prawcore>=2.4.0
+
+# Additional standard library replacements (if needed)
+# These are typically included with Python but listed for completeness
+configparser>=6.0.0
